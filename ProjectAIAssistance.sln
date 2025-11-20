@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.10.35122.118
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ProjectAIAssistance", "ProjectAIAssistance\ProjectAIAssistance.csproj", "{3242E325-5B68-457A-905A-9A84FA68CCFB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3242E325-5B68-457A-905A-9A84FA68CCFB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3242E325-5B68-457A-905A-9A84FA68CCFB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3242E325-5B68-457A-905A-9A84FA68CCFB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3242E325-5B68-457A-905A-9A84FA68CCFB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4446919C-8E29-49C5-A8DC-7DF2535766F1}
+	EndGlobalSection
+EndGlobal
